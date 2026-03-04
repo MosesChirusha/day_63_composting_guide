@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 63 · composting guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>
+            Composting guide
+            <span>environment</span>
+        </h1>
+        <div class="sub">
+            turn organic waste into garden gold – step by step
+        </div>
+
+        <!-- progress panel -->
+        <div class="progress-panel" id="progressPanel">
+            <div class="progress-stats">
+                <div class="stat-row">
+                    <span id="completedSteps">0</span>
+                    <span>/ <span id="totalSteps">5</span> steps completed</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+                </div>
+            </div>
+            <div class="score-badge" id="progressMessage">getting started</div>
+            <button class="reset-btn" id="resetBtn">↻ reset progress</button>
+        </div>
+
+        <!-- main steps -->
+        <div class="steps-grid" id="stepsContainer">
+            <!-- step 1 -->
+            <div class="step-card" data-step="1">
+                <div class="step-header">
+                    <div class="step-icon"></div>
+                    <div class="step-title">1. Choose a location</div>
+                </div>
+                <div class="step-desc">
+                    Pick a dry, shady spot near a water source. Good drainage is key – avoid low areas where water pools.
+                </div>
+                <div class="step-check">
+                    <input type="checkbox" id="step1" data-step="1">
+                    <label for="step1">✓ I've done this</label>
+                </div>
+            </div>
+            <!-- step 2 -->
+            <div class="step-card" data-step="2">
+                <div class="step-header">
+                    <div class="step-icon"></div>
+                    <div class="step-title">2. Gather materials</div>
+                </div>
+                <div class="step-desc">
+                    You'll need a bin (or just a pile), a pitchfork, and a mix of "greens" (nitrogen) and "browns" (carbon).
+                </div>
+                <div class="step-check">
+                    <input type="checkbox" id="step2" data-step="2">
+                    <label for="step2">✓ I've done this</label>
+                </div>
+            </div>
+            <!-- step 3 -->
+            <div class="step-card" data-step="3">
+                <div class="step-header">
+                    <div class="step-icon"></div>
+                    <div class="step-title">3. Layer greens & browns</div>
+                </div>
+                <div class="step-desc">
+                    Start with coarse browns (twigs), then alternate greens and browns. Aim for 1 part greens to 2-3 parts browns.
+                </div>
+                <div class="step-check">
+                    <input type="checkbox" id="step3" data-step="3">
+                    <label for="step3">✓ I've done this</label>
+                </div>
+            </div>
+            <!-- step 4 -->
+            <div class="step-card" data-step="4">
+                <div class="step-header">
+                    <div class="step-icon"></div>
+                    <div class="step-title">4. Maintain the pile</div>
+                </div>
+                <div class="step-desc">
+                    Keep it moist like a wrung‑out sponge. Turn every 1‑2 weeks to add oxygen. Monitor temperature.
+                </div>
+                <div class="step-check">
+                    <input type="checkbox" id="step4" data-step="4">
+                    <label for="step4">✓ I'm maintaining</label>
+                </div>
+            </div>
+            <!-- step 5 -->
+            <div class="step-card" data-step="5">
+                <div class="step-header">
+                    <div class="step-icon"></div>
+                    <div class="step-title">5. Harvest compost</div>
+                </div>
+                <div class="step-desc">
+                    After 2‑6 months, compost becomes dark, crumbly, and earthy‑smelling. Sift out large pieces and use in your garden.
+                </div>
+                <div class="step-check">
+                    <input type="checkbox" id="step5" data-step="5">
+                    <label for="step5">✓ I've harvested</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- additional info: greens & browns, troubleshooting -->
+        <div class="info-grid">
+            <div class="info-card">
+                <div class="info-title">
+                    <span class="emoji"></span> Greens (nitrogen)
+                </div>
+                <div class="col">
+                    <ul>
+                        <li>Fruit & veggie scraps</li>
+                        <li>Coffee grounds & filters</li>
+                        <li>Fresh grass clippings</li>
+                        <li>Plant trimmings</li>
+                        <li>Eggshells (crushed)</li>
+                        <li>Manure (herbivores only)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="info-card">
+                <div class="info-title">
+                    <span class="emoji"></span> Browns (carbon)
+                </div>
+                <div class="col">
+                    <ul>
+                        <li>Dry leaves</li>
+                        <li>Straw or hay</li>
+                        <li>Shredded paper/cardboard</li>
+                        <li>Wood chips & sawdust</li>
+                        <li>Nut shells</li>
+                        <li>Paper towels (unbleached)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="info-card">
+                <div class="info-title">
+                    <span class="emoji"></span> Troubleshooting
+                </div>
+                <ul class="troubleshoot-list">
+                    <li><strong>Bad smell?</strong> Too wet or too many greens – add browns and turn.</li>
+                    <li><strong>Not heating up?</strong> Too dry or too small – add greens and water.</li>
+                    <li><strong>Pests?</strong> Bury food scraps under browns or use a bin with lid.</li>
+                    <li><strong>Too slow?</strong> Chop materials smaller, turn more often.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-note">
+            day 63 of #90DaysChallenge — every handful of compost keeps waste out of landfills
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
